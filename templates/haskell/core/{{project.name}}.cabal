@@ -43,17 +43,17 @@ tested-with:
     9.14.1
   }
 
-homepage: https://github.com/{{project.repo}}#readme
-bug-reports: https://github.com/{{project.repo}}/issues
+homepage: https://github.com/{{project.owner}}/{{project.repo}}#readme
+bug-reports: https://github.com/{{project.owner}}/{{project.repo}}/issues
 
 source-repository head
   type: git
-  location: https://github.com/{{project.repo}}.git
+  location: https://github.com/{{project.owner}}/{{project.repo}}.git
   subdir: core
 
 source-repository this
   type: git
-  location: https://github.com/{{project.repo}}.git
+  location: https://github.com/{{project.owner}}/{{project.repo}}.git
   subdir: core
   -- NB: This is the repo version, which is distinct from the package version.
   tag: v0.1.0

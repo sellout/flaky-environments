@@ -10,7 +10,7 @@
 
 ## usage
 
-- [user guide](https://sellout.github.io/{{project.name}})
+- [user guide](https://{{project.owner}}.github.io/{{project.repo}})
 - [comparisons to similar projects](#comparisons)
 
 ### licensing

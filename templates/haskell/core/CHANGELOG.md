@@ -13,4 +13,4 @@ and this project adheres to the [Haskell Package Versioning Policy](https://pvp.
 
 <!-- NB: The version on the left is the Haskell package version (PVP), the version on the right is the repo (tag) version (SemVer). Their only relationship is that a change of any severity on the left implies a change of at least that severity on the right. -->
 
-[0.0.1.0]: https://github.com/{{project.repo}}/releases/tag/v0.1.0
+[0.0.1.0]: https://github.com/{{project.owner}}/{{project.repo}}/releases/tag/v0.1.0
