@@ -15,3 +15,5 @@
 ;; (eval-after-load 'package-lint
 ;;   '(add-to-list 'package-lint--allowed-prefix-mappings
 ;;      '("elisp-reader" . ("er"))))
+
+(eldev-use-plugin 'autoloads)
