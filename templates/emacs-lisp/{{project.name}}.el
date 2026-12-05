@@ -3,7 +3,7 @@
 ;; Author: Greg Pfeil <greg@technomadic.org>
 ;; Keywords: local
 ;; Package-Requires: ((emacs "24.1"))
-;; URL: https://github.com/{{project.repo}}
+;; URL: https://github.com/{{project.owner}}/{{project.repo}}
 ;; Version: 0.1.0
 
 ;;; Commentary:

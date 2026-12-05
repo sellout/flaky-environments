@@ -1,7 +1,7 @@
 #+title: {{project.name}}
 
 #+ATTR_HTML: :alt Nix CI
-https://nix-ci.com/badge/gh:sellout:{{project.name}}
+[[https://nix-ci.com/gh:{{project.owner}}:{{project.repo}}][https://nix-ci.com/badge/gh:{{project.owner}}:{{project.repo}}]]
 #+ATTR_HTML: :alt Packaging status
 [[https://repology.org/project/emacs:{{project.name}}/versions][https://repology.org/badge/tiny-repos/emacs:{{project.name}}.svg]]
 #+ATTR_HTML: :alt Latest packaged versions

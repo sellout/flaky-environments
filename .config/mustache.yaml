@@ -3,7 +3,8 @@
     {
       "description": "Making it simpler to manage poly-repo projects (and projectiverses).",
       "name": "flaky-environments",
-      "repo": "sellout/flaky-environments",
+      "owner": "sellout",
+      "repo": "flaky-environments",
       "summary": "Templates & shells for dev environments",
     },
   "type": { "name": "nix" },
