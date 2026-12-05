@@ -1,5 +1,5 @@
 {
-  description = "{{project.summary}}";
+  description = "{{{project.summary}}}";
 
   nixConfig = {
     allow-import-from-derivation = false;

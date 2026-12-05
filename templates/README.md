@@ -17,7 +17,7 @@ nix flake init "flaky#<project-type>"
 
 This will automatically add all the template files to the new repository, but not stage any of the contents.
 
-The templates then contain [Mustache](http://mustache.github.io/)-style templating, which can either be automatically populated with Mustache or a related tool, or can be manually replaced by searching for `{{.*?}}`.
+The templates then contain [Mustache](http://mustache.github.io/)-style templating, which can either be automatically populated with Mustache or a related tool, or can be manually replaced by searching for `{{{?.*?}}}?`. Free-text fields (like `project.summary`) use triple braces, because Mustache HTML-escapes double-braced values, and none of the templates are HTML.
 
 ### syncing changes to the templates
 

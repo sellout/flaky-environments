@@ -8,7 +8,7 @@
 }: {
   project = {
     name = "{{project.name}}";
-    summary = "{{project.summary}}";
+    summary = "{{{project.summary}}}";
     file = let
       ## Cabal requires many files to exist at the package level, rather than
       ## the repo level. This makes copies of the individual files into the

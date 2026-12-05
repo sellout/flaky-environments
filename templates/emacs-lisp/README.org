@@ -9,9 +9,9 @@
 #+ATTR_HTML: :alt Project Manager
 [[https://sellout.github.io/project-manager/][https://img.shields.io/badge/%20-Project%20Manager-%235277C3?logo=nixos&labelColor=%23cccccc]]
 
-{{project.summary}}
+{{{project.summary}}}
 
-{{project.description}}
+{{{project.description}}}
 
 * usage
 
