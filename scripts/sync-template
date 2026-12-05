@@ -32,6 +32,8 @@ Usage:
 
   When merging, a file the template no longer has is deleted if it’s unchanged
   from the old template, and otherwise left in place and reported as a
+  conflict. Conversely, a file deleted locally stays deleted, unless the
+  template has changed it since the last sync, which is reported as a
   conflict.
 
   Caveats:
@@ -136,8 +138,15 @@ if [[ ${have_base} == true ]]; then
     file="${file#./}"
     target="${project_dir}/${file}"
     if [[ ! -e ${target} ]]; then
-      mkdir -p "$(dirname "${target}")"
-      cp -p "${new_dir}/${file}" "${target}"
+      if [[ ! -f "${base_dir}/${file}" ]]; then
+        # New to the template.
+        mkdir -p "$(dirname "${target}")"
+        cp -p "${new_dir}/${file}" "${target}"
+      elif ! cmp --silent "${base_dir}/${file}" "${new_dir}/${file}"; then
+        conflicts+=("${file} (deleted locally, but changed in the template)")
+      fi
+      # Otherwise it was deleted locally and the template hasn’t changed it, so
+      # it stays deleted.
     elif [[ -f "${base_dir}/${file}" ]] \
       && cmp --silent "${base_dir}/${file}" "${new_dir}/${file}"; then
       # The template didn’t change this file, so whatever is local stands.
