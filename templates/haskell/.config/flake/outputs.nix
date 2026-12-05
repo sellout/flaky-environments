@@ -111,8 +111,7 @@ in
       defaultGhcVersion = "9.12.5";
 
       ## GHC 9.12 and later fail to build on i686-linux (`ld.gold` runs out of
-      ## address space linking the compiler), so that system defaults to the
-      ## newest GHC that does build.
+      ## address space linking the compiler).
       systemDefaultGhcVersion = system:
         if system == "i686-linux"
         then "9.10.3"

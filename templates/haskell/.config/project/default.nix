@@ -63,8 +63,6 @@
 
   imports = [./hlint.nix];
 
-  ## Generated configuration, not prose.
-  ##
   ## TODO: When `perPackageFiles` moves upstream, move this as well.
   programs.vale.excludes = ["*/henforcer.toml"];
 
