@@ -3,7 +3,7 @@
 {...}: {
   project = {
     name = "{{project.name}}";
-    summary = "{{project.summary}}";
+    summary = "{{{project.summary}}}";
   };
 
   ## formatting

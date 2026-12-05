@@ -1,4 +1,4 @@
-;;; {{project.name}}.el --- {{project.summary}}  -*- lexical-binding: t; -*-
+;;; {{project.name}}.el --- {{{project.summary}}}  -*- lexical-binding: t; -*-
 
 ;; Author: Greg Pfeil <greg@technomadic.org>
 ;; Keywords: local
@@ -8,7 +8,7 @@
 
 ;;; Commentary:
 
-;; {{project.description}}
+;; {{{project.description}}}
 
 ;;; Code:
 

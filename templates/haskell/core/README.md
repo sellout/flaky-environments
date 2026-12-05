@@ -4,9 +4,9 @@
 [![Packaging status](https://repology.org/badge/tiny-repos/haskell:{{project.name}}.svg)](https://repology.org/project/haskell:{{project.name}}/versions)
 [![latest packaged versions](https://repology.org/badge/latest-versions/haskell:{{project.name}}.svg)](https://repology.org/project/haskell:{{project.name}}/versions)
 
-{{project.summary}}
+{{{project.summary}}}
 
-{{project.description}}
+{{{project.description}}}
 
 ## usage
 

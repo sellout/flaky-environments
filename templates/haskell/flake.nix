@@ -1,5 +1,5 @@
 {
-  description = "{{project.summary}}";
+  description = "{{{project.summary}}}";
 
   nixConfig = {
     ## NOTE: This is a consequence of the prevailing Haskell infrastructure.
