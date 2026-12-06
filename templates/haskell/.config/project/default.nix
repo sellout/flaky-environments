@@ -70,13 +70,8 @@
 
   ## CI
   services.haskell-ci = {
-    ## Nix’s default GHC (`self.lib.defaultGhcVersion`) isn’t a release that
-    ## GitHub runners can install, so use the latest 9.12 release here.
-    defaultGhcVersion = "9.12.4";
     ghcVersions = self.lib.nonNixTestedGhcVersions;
     cabalPackages = {"${config.project.name}" = "core";};
-    ## The latest Stackage LTS that we also build on GitHub for.
-    latestGhcVersion = "9.10.1";
   };
   services.nix-ci.allow-import-from-derivation = lib.mkForce true;
 
