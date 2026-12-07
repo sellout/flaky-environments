@@ -37,7 +37,7 @@
         pkgs.shellcheck
         pkgs.shfmt
       ]
-      ## NB: bash-language-server fails on i686-linux with Nixpkgs 24.11.
+      ## NOTE: bash-language-server fails on i686-linux with Nixpkgs 24.11.
       ++ lib.optional (pkgs.stdenv.hostPlatform.system != "i686-linux")
       pkgs.bash-language-server;
   });

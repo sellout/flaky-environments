@@ -48,10 +48,10 @@ in
     packages = {
       default = self.packages.${system}.${pname};
 
-      ## NB: Can’t use `pkgs.checkedDrv, because `set -o nounset` causes
-      ##    `libtoolize` to fail with “line 2775: debug_mode: unbound
-      ##     variable”. And you can’t run `set` to disable it locally in
-      ##     pre/post hooks (because they’re run in a subshell).
+      ## NOTE: Can’t use `pkgs.checkedDrv, because `set -o nounset` causes
+      ##       `libtoolize` to fail with “line 2775: debug_mode: unbound
+      ##       variable”. And you can’t run `set` to disable it locally in
+      ##       pre/post hooks (because they’re run in a subshell).
       "${pname}" = pkgs.shellchecked (stdenv.mkDerivation {
         inherit pname src;
 

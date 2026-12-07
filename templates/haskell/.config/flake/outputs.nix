@@ -81,9 +81,9 @@ in
 
       haskell = flaky-haskell.lib.haskellOverlay cabalPackages;
 
-      ## NB: Dependencies that are overridden because they are broken in
-      ##     Nixpkgs should be pushed upstream to Flaky. This is for
-      ##     dependencies that we override for reasons local to the project.
+      ## NOTE: Dependencies that are overridden because they are broken in
+      ##       Nixpkgs should be pushed upstream to Flaky. This is for
+      ##       dependencies that we override for reasons local to the project.
       haskellDependencies = final: prev: hfinal: hprev: {};
     };
 
@@ -168,8 +168,8 @@ in
   // flake-utils.lib.eachSystem supportedSystems
   (system: let
     pkgs = nixpkgs.legacyPackages.${system}.appendOverlays [
-      ## NB: This uses `self.overlays.default` because packages need to be
-      ##     able to find other packages in this flake as dependencies.
+      ## NOTE: This uses `self.overlays.default` because packages need to be
+      ##       able to find other packages in this flake as dependencies.
       self.overlays.default
     ];
   in {
@@ -195,7 +195,7 @@ in
       cabalPackages
       (hpkgs:
         [self.projectConfigurations.${system}.packages.path]
-        ## NB: Haskell Language Server no longer supports GHC <9.6.
+        ## NOTE: Haskell Language Server no longer supports GHC <9.6.
         ++ nixpkgs.lib.optional
         (nixpkgs.lib.versionAtLeast hpkgs.ghc.version "9.6"
           ## TODO: With Nixpkgs 25.11, HLS complains about conflicting package

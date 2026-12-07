@@ -9,7 +9,7 @@ This also has `devShells` to make it easier to work on projects that don’t hav
 
 Some “template-y” files are instead in a [community health file repository](https://github.com/sellout/.github) that’s shared by all repositories under the “sellout” user. Individual repositories may override these files as necessary, and repositories in a different org won’t benefit from the repository. Some of these files may eventually transition to templates (for example., CONTRIBUTING.md) if it’s deemed important for them to be part of the source tree.
 
-**NB**: This repository disables [Renovate](https://docs.renovatebot.com/)’s automerge functionality, because the template validation checks can’t currently be run in CI. Therefore, `nix flake check` should be manually run on the branch before merging any PR.
+**NOTE**: This repository disables [Renovate](https://docs.renovatebot.com/)’s automerge functionality, because the template validation checks can’t currently be run in CI. Therefore, `nix flake check` should be manually run on the branch before merging any PR.
 
 ## usage
 
@@ -70,7 +70,7 @@ nix develop flaky#<project-type>
 
 If you use [direnv](https://direnv.net/), adding `nix develop flaky#<project-type>` to a `.envrc` in the project-path should automate this for you.
 
-**NB**: The `default` `devShell` doesn’t correspond to the `default` template. The `default` `devShell` is for developing _this_ flake, while the `default` template is an alias for the `nix` template (and thus corresponds to the `nix` `devShell`).
+**NOTE**: The `default` `devShell` doesn’t correspond to the `default` template. The `default` `devShell` is for developing _this_ flake, while the `default` template is an alias for the `nix` template (and thus corresponds to the `nix` `devShell`).
 
 ## development environment
 

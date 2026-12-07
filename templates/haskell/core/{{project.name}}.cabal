@@ -55,7 +55,7 @@ source-repository this
   type: git
   location: https://github.com/{{project.owner}}/{{project.repo}}.git
   subdir: core
-  -- NB: This is the repo version, which is distinct from the package version.
+  -- NOTE: This is the repo version, which is distinct from the package version.
   tag: v0.1.0
 
 custom-setup
@@ -241,8 +241,8 @@ test-suite doctests
       -- to ensure it gets built before this test-suite, even though the package
       -- appears to be unused.
       -Wno-unused-packages
-  -- NB: Adjust this to contain any components that may have doctests (including
-  --     executables).
+  -- NOTE: Adjust this to contain any components that may have doctests
+  --       (including executables).
   x-doctest-components:
     lib
   -- TODO: The sections below here are necessary because we don’t have control
