@@ -7,7 +7,7 @@ final: prev: {
     else {});
 
   rust-analyzer-unwrapped = prev.rust-analyzer-unwrapped.overrideAttrs (old: {
-    ## NB: Tests fail on i686-linux with Nixpkgs 24.11.
+    ## NOTE: Tests fail on i686-linux with Nixpkgs 24.11.
     doCheck = final.stdenv.hostPlatform.system != "i686-linux";
   });
 }

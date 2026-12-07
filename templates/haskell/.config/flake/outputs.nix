@@ -81,9 +81,9 @@ in
 
       haskell = flaky-haskell.lib.haskellOverlay cabalPackages;
 
-      ## NB: Dependencies that are overridden because they are broken in
-      ##     Nixpkgs should be pushed upstream to Flaky. This is for
-      ##     dependencies that we override for reasons local to the project.
+      ## NOTE: Dependencies that are overridden because they are broken in
+      ##       Nixpkgs should be pushed upstream to Flaky. This is for
+      ##       dependencies that we override for reasons local to the project.
       haskellDependencies = final: prev: hfinal: hprev: {};
     };
 
@@ -111,8 +111,7 @@ in
       defaultGhcVersion = "9.12.5";
 
       ## GHC 9.12 and later fail to build on i686-linux (`ld.gold` runs out of
-      ## address space linking the compiler), so that system defaults to the
-      ## newest GHC that does build.
+      ## address space linking the compiler).
       systemDefaultGhcVersion = system:
         if system == "i686-linux"
         then "9.10.3"
@@ -169,8 +168,8 @@ in
   // flake-utils.lib.eachSystem supportedSystems
   (system: let
     pkgs = nixpkgs.legacyPackages.${system}.appendOverlays [
-      ## NB: This uses `self.overlays.default` because packages need to be
-      ##     able to find other packages in this flake as dependencies.
+      ## NOTE: This uses `self.overlays.default` because packages need to be
+      ##       able to find other packages in this flake as dependencies.
       self.overlays.default
     ];
   in {
@@ -196,7 +195,7 @@ in
       cabalPackages
       (hpkgs:
         [self.projectConfigurations.${system}.packages.path]
-        ## NB: Haskell Language Server no longer supports GHC <9.6.
+        ## NOTE: Haskell Language Server no longer supports GHC <9.6.
         ++ nixpkgs.lib.optional
         (nixpkgs.lib.versionAtLeast hpkgs.ghc.version "9.6"
           ## TODO: With Nixpkgs 25.11, HLS complains about conflicting package

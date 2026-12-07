@@ -40,10 +40,10 @@
       "dc0697c51a4ed5479d3ac7fcb304478729ab2793" # nix fmt
     ];
     treefmt = {
-      ## NB: This is normally "flake.nix", but since this repo contains
-      ##     sub-flakes, we pick a random file that is unlikely to exist
-      ##     anywhere else in the tree (and we can’t use .git/config, because it
-      ##     doesn’t exist in worktrees).
+      ## NOTE: This is normally "flake.nix", but since this repo contains
+      ##       sub-flakes, we pick a random file that is unlikely to exist
+      ##       anywhere else in the tree (and we can’t use .git/config, because
+      ##       it doesn’t exist in worktrees).
       projectRootFile = lib.mkForce "scripts/sync-template";
       settings = {
         formatter.shfmt = {
